@@ -1,9 +1,18 @@
 
 """
-Method overriding
-typing module
+New concepts:
+abc allows us to use an abstractmethod decorator, which ensures that all child classes have decorated
+methods of its parent class overriden, otherwise TypeError.
 
-
+typing module allows for more specific type hints allowing you to document your code.
+Examples:
+x: Any -> x could be anything
+x: List[int] -> x is a list of integers
+x: Dict[str, str] -> x is a dictionary with strings as keys and values
+x: Optional[bool] -> x can be bool or nothing
+Same thing:
+x: str | int -> x has to be one or the other (newer, preferred)
+x: Union[str, int] -> x has to be one or the other (older)
 """
 
 from typing import Any, List, Dict, Union, Optional  # noqa: F401
